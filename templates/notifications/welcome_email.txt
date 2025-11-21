@@ -1,0 +1,17 @@
+Bienvenue sur AfriStyle Boutique !
+
+Bonjour {{ user.first_name }},
+
+Nous sommes ravis de vous compter parmi nos clients.
+
+Votre compte a été créé avec succès. Vous pouvez dès maintenant :
+
+- Parcourir notre catalogue de produits africains
+- Créer votre liste de souhaits
+- Passer vos premières commandes
+- Bénéficier de promotions exclusives
+
+Visitez notre site : {{ site_url }}
+
+© 2024 AfriStyle Boutique. Tous droits réservés.
+Abidjan, Côte d'Ivoire

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Bienvenue sur AfriStyle Boutique</title>
+</head>
+<body>
+    <div style="max-width: 600px; margin: 0 auto; font-family: Arial, sans-serif;">
+        <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 20px; text-align: center;">
+            <h1 style="color: white; margin: 0;">AfriStyle Boutique</h1>
+        </div>
+
+        <div style="padding: 20px;">
+            <h2>Bienvenue {{ user.first_name }} !</h2>
+            <p>Nous sommes ravis de vous compter parmi nos clients.</p>
+
+            <div style="background: #f8f9fa; padding: 15px; border-radius: 5px; margin: 20px 0;">
+                <p>Votre compte a été créé avec succès. Vous pouvez dès maintenant :</p>
+                <ul>
+                    <li>Parcourir notre catalogue de produits africains</li>
+                    <li>Créer votre liste de souhaits</li>
+                    <li>Passer vos premières commandes</li>
+                    <li>Bénéficier de promotions exclusives</li>
+                </ul>
+            </div>
+
+            <a href="{{ site_url }}"
+               style="background: #667eea; color: white; padding: 12px 30px;
+                      text-decoration: none; border-radius: 5px; display: inline-block;">
+                Découvrir nos produits
+            </a>
+        </div>
+
+        <div style="background: #f8f9fa; padding: 20px; text-align: center; margin-top: 20px;">
+            <p>© 2024 AfriStyle Boutique. Tous droits réservés.</p>
+            <p>Abidjan, Côte d'Ivoire</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,228 @@
+[2025-11-21 12:43:52,150] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 12:44:19,907] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\afristyle_backend\settings\base.py changed, reloading.
+[2025-11-21 12:44:22,037] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 12:44:55,941] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\afristyle_backend\settings\base.py changed, reloading.
+[2025-11-21 12:44:56,954] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 12:45:09,779] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\afristyle_backend\settings\base.py changed, reloading.
+[2025-11-21 12:45:10,507] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 13:12:53,344] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\core\__init__.py changed, reloading.
+[2025-11-21 13:12:55,212] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 13:15:03,641] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\core\apps.py changed, reloading.
+[2025-11-21 13:15:05,094] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 13:18:47,662] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\afristyle_backend\settings\base.py changed, reloading.
+[2025-11-21 13:18:49,348] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 13:56:58,599] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\search\apps.py changed, reloading.
+[2025-11-21 13:56:59,522] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 13:58:20,183] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\analytics\apps.py changed, reloading.
+[2025-11-21 13:58:21,805] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 14:24:27,282] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\afristyle_backend\settings\base.py changed, reloading.
+[2025-11-21 14:24:32,637] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 14:24:42,753] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\core\__init__.py changed, reloading.
+[2025-11-21 14:24:43,542] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 15:10:32,021] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\blog\apps.py changed, reloading.
+[2025-11-21 15:10:34,666] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 15:15:39,100] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\cms\apps.py changed, reloading.
+[2025-11-21 15:15:39,987] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 15:26:55,167] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\afristyle_backend\settings\base.py changed, reloading.
+[2025-11-21 15:26:56,055] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 15:27:43,959] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\afristyle_backend\settings\base.py changed, reloading.
+[2025-11-21 15:27:44,760] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 15:39:32,475] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\afristyle_backend\settings\base.py changed, reloading.
+[2025-11-21 15:39:33,338] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 15:43:18,636] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\wishes\apps.py changed, reloading.
+[2025-11-21 15:43:19,557] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 15:43:22,053] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\wishes\apps.py changed, reloading.
+[2025-11-21 15:43:22,797] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 15:44:03,915] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\chat\apps.py changed, reloading.
+[2025-11-21 15:44:04,685] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 15:46:33,233] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\chat\apps.py changed, reloading.
+[2025-11-21 15:46:34,118] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 15:48:06,087] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\core\api\views.py changed, reloading.
+[2025-11-21 15:48:06,968] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 15:56:06,503] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\wishes\apps.py changed, reloading.
+[2025-11-21 15:56:07,809] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 15:58:02,264] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 16:00:27,113] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 16:02:58,528] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\afristyle_backend\settings\base.py changed, reloading.
+[2025-11-21 16:02:59,865] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 16:03:02,426] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\afristyle_backend\settings\base.py changed, reloading.
+[2025-11-21 16:03:04,549] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 16:03:51,910] INFO django.utils.autoreload (266) - C:\Users\danie\PycharmProjects\afristyle_boutique\afristyle_backend\settings\__init__.py changed, reloading.
+[2025-11-21 16:03:52,626] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 16:04:10,878] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 16:05:46,089] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 16:13:14,931] INFO django.utils.autoreload (668) - Watching for file changes with StatReloader
+[2025-11-21 16:42:14,368] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 16:43:12,298] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\.venv\Lib\site-packages\redis\client.py changed, reloading.
+[2025-11-21 16:43:12,960] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 16:43:30,171] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 16:45:39,178] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 16:46:47,368] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\chat\api\views.py changed, reloading.
+[2025-11-21 16:46:48,045] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 16:47:54,078] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\wishes\api\views.py changed, reloading.
+[2025-11-21 16:47:54,753] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 16:48:43,267] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 16:49:40,607] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 16:56:52,300] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\afristyle_backend\__init__.py changed, reloading.
+[2025-11-21 16:56:52,994] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 16:57:16,447] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\.venv\Lib\site-packages\urllib3\util\ssl_.py changed, reloading.
+[2025-11-21 16:57:19,596] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 16:57:50,827] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\users\models.py changed, reloading.
+[2025-11-21 16:57:52,400] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 16:59:33,257] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\search\apps.py changed, reloading.
+[2025-11-21 16:59:34,045] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:01:53,568] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\.venv\Lib\site-packages\cryptography\__init__.py changed, reloading.
+[2025-11-21 17:01:54,698] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:06:13,720] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\.venv\Lib\site-packages\urllib3\exceptions.py changed, reloading.
+[2025-11-21 17:06:14,404] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:06:20,753] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\.venv\Lib\site-packages\cryptography\__about__.py changed, reloading.
+[2025-11-21 17:06:21,464] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:06:25,608] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:09:02,876] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\search\__init__.py changed, reloading.
+[2025-11-21 17:09:02,883] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\search\__init__.py changed, reloading.
+[2025-11-21 17:09:03,836] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:09:03,836] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:09:13,969] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\search\apps.py changed, reloading.
+[2025-11-21 17:09:13,978] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\search\apps.py changed, reloading.
+[2025-11-21 17:09:14,799] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:09:14,805] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:09:55,752] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\search\services\search_service.py changed, reloading.
+[2025-11-21 17:09:55,761] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\search\services\search_service.py changed, reloading.
+[2025-11-21 17:09:56,649] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:09:56,656] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:10:47,068] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\search\api\views.py changed, reloading.
+[2025-11-21 17:10:47,069] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\search\api\views.py changed, reloading.
+[2025-11-21 17:10:48,182] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:10:48,183] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:11:00,066] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\search\api\serializers.py changed, reloading.
+[2025-11-21 17:11:00,082] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\search\api\serializers.py changed, reloading.
+[2025-11-21 17:11:00,920] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:11:00,940] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:11:13,048] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\search\api\urls.py changed, reloading.
+[2025-11-21 17:11:13,077] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\search\api\urls.py changed, reloading.
+[2025-11-21 17:11:13,879] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:11:13,884] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:12:07,121] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\afristyle_backend\settings\base.py changed, reloading.
+[2025-11-21 17:12:07,139] INFO django.utils.autoreload (265) - C:\Users\danie\PycharmProjects\afristyle_boutique\afristyle_backend\settings\base.py changed, reloading.
+[2025-11-21 17:12:07,993] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:12:07,993] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:14:11,142] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 17:39:32,595] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 18:47:28,946] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 18:53:02,415] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 18:55:16,550] WARNING django.request (253) - Not Found: /
+[2025-11-21 18:55:16,550] WARNING django.server (213) - "GET / HTTP/1.1" 404 179
+[2025-11-21 18:55:16,842] WARNING django.request (253) - Not Found: /logo.png
+[2025-11-21 18:55:16,843] WARNING django.server (213) - "GET /logo.png HTTP/1.1" 404 179
+[2025-11-21 18:55:16,895] WARNING django.request (253) - Not Found: /favicon.ico
+[2025-11-21 18:55:16,896] WARNING django.server (213) - "GET /favicon.ico HTTP/1.1" 404 179
+[2025-11-21 18:55:18,221] INFO django.server (213) - "GET /admin HTTP/1.1" 301 0
+[2025-11-21 18:55:18,318] INFO django.server (213) - "GET /admin/ HTTP/1.1" 302 0
+[2025-11-21 18:55:18,683] INFO django.server (213) - "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4248
+[2025-11-21 18:55:18,715] WARNING django.request (253) - Not Found: /static/admin/css/base.css
+[2025-11-21 18:55:18,716] WARNING django.request (253) - Not Found: /static/admin/css/dark_mode.css
+[2025-11-21 18:55:18,718] WARNING django.server (213) - "GET /static/admin/css/base.css HTTP/1.1" 404 179
+[2025-11-21 18:55:18,720] WARNING django.request (253) - Not Found: /static/admin/js/theme.js
+[2025-11-21 18:55:18,720] WARNING django.server (213) - "GET /static/admin/css/dark_mode.css HTTP/1.1" 404 179
+[2025-11-21 18:55:18,721] WARNING django.server (213) - "GET /static/admin/js/theme.js HTTP/1.1" 404 179
+[2025-11-21 18:55:18,759] WARNING django.request (253) - Not Found: /static/admin/css/nav_sidebar.css
+[2025-11-21 18:55:18,761] WARNING django.request (253) - Not Found: /static/admin/css/login.css
+[2025-11-21 18:55:18,761] WARNING django.server (213) - "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 404 179
+[2025-11-21 18:55:18,762] WARNING django.server (213) - "GET /static/admin/css/login.css HTTP/1.1" 404 179
+[2025-11-21 18:55:18,764] WARNING django.request (253) - Not Found: /static/admin/css/responsive.css
+[2025-11-21 18:55:18,765] WARNING django.server (213) - "GET /static/admin/css/responsive.css HTTP/1.1" 404 179
+[2025-11-21 18:55:18,766] WARNING django.request (253) - Not Found: /static/admin/js/nav_sidebar.js
+[2025-11-21 18:55:18,767] WARNING django.server (213) - "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 404 179
+[2025-11-21 18:55:18,978] INFO django.server (213) - "GET /admin/login/logo.png HTTP/1.1" 302 0
+[2025-11-21 18:55:18,997] INFO django.server (213) - "GET /admin/login/?next=/admin/login/logo.png HTTP/1.1" 200 4276
+[2025-11-21 18:55:19,151] INFO django.server (213) - "GET /admin/ HTTP/1.1" 302 0
+[2025-11-21 18:55:19,165] INFO django.server (213) - "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4248
+[2025-11-21 18:55:19,221] WARNING django.request (253) - Not Found: /static/admin/css/base.css
+[2025-11-21 18:55:19,223] WARNING django.request (253) - Not Found: /static/admin/css/dark_mode.css
+[2025-11-21 18:55:19,226] WARNING django.request (253) - Not Found: /static/admin/js/theme.js
+[2025-11-21 18:55:19,226] WARNING django.server (213) - "GET /static/admin/css/base.css HTTP/1.1" 404 179
+[2025-11-21 18:55:19,227] WARNING django.server (213) - "GET /static/admin/css/dark_mode.css HTTP/1.1" 404 179
+[2025-11-21 18:55:19,228] WARNING django.server (213) - "GET /static/admin/js/theme.js HTTP/1.1" 404 179
+[2025-11-21 18:55:19,269] WARNING django.request (253) - Not Found: /static/admin/css/nav_sidebar.css
+[2025-11-21 18:55:19,271] WARNING django.request (253) - Not Found: /static/admin/css/login.css
+[2025-11-21 18:55:19,272] WARNING django.request (253) - Not Found: /static/admin/css/responsive.css
+[2025-11-21 18:55:19,274] WARNING django.server (213) - "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 404 179
+[2025-11-21 18:55:19,275] WARNING django.server (213) - "GET /static/admin/css/responsive.css HTTP/1.1" 404 179
+[2025-11-21 18:55:19,275] WARNING django.server (213) - "GET /static/admin/css/login.css HTTP/1.1" 404 179
+[2025-11-21 18:55:19,279] WARNING django.request (253) - Not Found: /static/admin/js/nav_sidebar.js
+[2025-11-21 18:55:19,280] WARNING django.server (213) - "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 404 179
+[2025-11-21 18:55:19,475] INFO django.server (213) - "GET /admin/login/logo.png HTTP/1.1" 302 0
+[2025-11-21 18:55:19,485] INFO django.server (213) - "GET /admin/login/?next=/admin/login/logo.png HTTP/1.1" 200 4276
+[2025-11-21 18:56:04,720] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 18:56:27,777] WARNING django.request (253) - Not Found: /
+[2025-11-21 18:56:27,778] WARNING django.server (213) - "GET / HTTP/1.1" 404 179
+[2025-11-21 18:56:27,936] WARNING django.request (253) - Not Found: /logo.png
+[2025-11-21 18:56:27,936] WARNING django.server (213) - "GET /logo.png HTTP/1.1" 404 179
+[2025-11-21 18:56:27,967] WARNING django.request (253) - Not Found: /favicon.ico
+[2025-11-21 18:56:27,968] WARNING django.server (213) - "GET /favicon.ico HTTP/1.1" 404 179
+[2025-11-21 18:56:32,421] INFO django.server (213) - "GET /api/docs/ HTTP/1.1" 200 4655
+[2025-11-21 18:56:33,544] INFO django.server (213) - "GET /admin/ HTTP/1.1" 302 0
+[2025-11-21 18:56:33,730] INFO django.server (81) - - Broken pipe from ('127.0.0.1', 57950)
+[2025-11-21 18:56:33,733] INFO django.server (213) - "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4248
+[2025-11-21 18:56:33,748] WARNING django.request (253) - Not Found: /static/admin/css/base.css
+[2025-11-21 18:56:33,748] WARNING django.server (213) - "GET /static/admin/css/base.css HTTP/1.1" 404 179
+[2025-11-21 18:56:33,750] WARNING django.request (253) - Not Found: /static/admin/js/theme.js
+[2025-11-21 18:56:33,751] WARNING django.request (253) - Not Found: /static/admin/css/dark_mode.css
+[2025-11-21 18:56:33,752] WARNING django.server (213) - "GET /static/admin/js/theme.js HTTP/1.1" 404 179
+[2025-11-21 18:56:33,753] WARNING django.server (213) - "GET /static/admin/css/dark_mode.css HTTP/1.1" 404 179
+[2025-11-21 18:56:33,791] WARNING django.request (253) - Not Found: /static/admin/css/login.css
+[2025-11-21 18:56:33,792] WARNING django.request (253) - Not Found: /static/admin/css/responsive.css
+[2025-11-21 18:56:33,794] WARNING django.request (253) - Not Found: /static/admin/css/nav_sidebar.css
+[2025-11-21 18:56:33,794] WARNING django.server (213) - "GET /static/admin/css/responsive.css HTTP/1.1" 404 179
+[2025-11-21 18:56:33,795] WARNING django.server (213) - "GET /static/admin/css/login.css HTTP/1.1" 404 179
+[2025-11-21 18:56:33,796] WARNING django.server (213) - "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 404 179
+[2025-11-21 18:56:33,801] WARNING django.request (253) - Not Found: /static/admin/js/nav_sidebar.js
+[2025-11-21 18:56:33,802] WARNING django.server (213) - "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 404 179
+[2025-11-21 18:56:33,887] INFO django.server (213) - "GET /admin/login/logo.png HTTP/1.1" 302 0
+[2025-11-21 18:56:33,898] INFO django.server (213) - "GET /admin/login/?next=/admin/login/logo.png HTTP/1.1" 200 4276
+[2025-11-21 18:56:41,534] INFO django.server (213) - "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+[2025-11-21 18:56:41,764] INFO django.server (213) - "GET /admin/ HTTP/1.1" 200 26263
+[2025-11-21 18:56:41,800] WARNING django.request (253) - Not Found: /static/admin/css/base.css
+[2025-11-21 18:56:41,801] WARNING django.server (213) - "GET /static/admin/css/base.css HTTP/1.1" 404 179
+[2025-11-21 18:56:41,804] WARNING django.request (253) - Not Found: /static/admin/css/dark_mode.css
+[2025-11-21 18:56:41,804] WARNING django.server (213) - "GET /static/admin/css/dark_mode.css HTTP/1.1" 404 179
+[2025-11-21 18:56:41,805] WARNING django.request (253) - Not Found: /static/admin/css/nav_sidebar.css
+[2025-11-21 18:56:41,807] WARNING django.request (253) - Not Found: /static/admin/js/theme.js
+[2025-11-21 18:56:41,809] WARNING django.request (253) - Not Found: /static/admin/css/dashboard.css
+[2025-11-21 18:56:41,810] WARNING django.server (213) - "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 404 179
+[2025-11-21 18:56:41,810] WARNING django.server (213) - "GET /static/admin/js/theme.js HTTP/1.1" 404 179
+[2025-11-21 18:56:41,812] WARNING django.request (253) - Not Found: /static/admin/css/responsive.css
+[2025-11-21 18:56:41,812] WARNING django.server (213) - "GET /static/admin/css/dashboard.css HTTP/1.1" 404 179
+[2025-11-21 18:56:41,813] WARNING django.server (213) - "GET /static/admin/css/responsive.css HTTP/1.1" 404 179
+[2025-11-21 18:56:41,821] WARNING django.request (253) - Not Found: /static/admin/css/nav_sidebar.css
+[2025-11-21 18:56:41,822] WARNING django.request (253) - Not Found: /static/admin/js/nav_sidebar.js
+[2025-11-21 18:56:41,824] WARNING django.server (213) - "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 404 179
+[2025-11-21 18:56:41,824] WARNING django.server (213) - "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 404 179
+[2025-11-21 18:56:41,946] WARNING django.request (253) - Not Found: /admin/logo.png
+[2025-11-21 18:56:41,947] WARNING django.server (213) - "GET /admin/logo.png HTTP/1.1" 404 179
+[2025-11-21 18:57:15,877] INFO django.utils.autoreload (667) - Watching for file changes with StatReloader
+[2025-11-21 18:57:18,859] WARNING django.request (253) - Not Found: /
+[2025-11-21 18:57:18,859] WARNING django.server (213) - "GET / HTTP/1.1" 404 179
+[2025-11-21 18:57:18,878] WARNING django.request (253) - Not Found: /
+[2025-11-21 18:57:18,879] WARNING django.server (213) - "GET / HTTP/1.1" 404 179
+[2025-11-21 18:57:19,135] WARNING django.request (253) - Not Found: /logo.png
+[2025-11-21 18:57:19,136] WARNING django.server (213) - "GET /logo.png HTTP/1.1" 404 179
+[2025-11-21 18:57:19,139] WARNING django.request (253) - Not Found: /logo.png
+[2025-11-21 18:57:19,139] WARNING django.server (213) - "GET /logo.png HTTP/1.1" 404 179
+[2025-11-21 18:57:23,009] INFO django.server (213) - "GET /admin/ HTTP/1.1" 200 26263
+[2025-11-21 18:57:23,037] WARNING django.request (253) - Not Found: /static/admin/css/base.css
+[2025-11-21 18:57:23,038] WARNING django.server (213) - "GET /static/admin/css/base.css HTTP/1.1" 404 179
+[2025-11-21 18:57:23,047] WARNING django.request (253) - Not Found: /static/admin/css/dark_mode.css
+[2025-11-21 18:57:23,048] WARNING django.request (253) - Not Found: /static/admin/js/theme.js
+[2025-11-21 18:57:23,051] WARNING django.request (253) - Not Found: /static/admin/css/responsive.css
+[2025-11-21 18:57:23,051] WARNING django.server (213) - "GET /static/admin/css/dark_mode.css HTTP/1.1" 404 179
+[2025-11-21 18:57:23,054] WARNING django.request (253) - Not Found: /static/admin/css/nav_sidebar.css
+[2025-11-21 18:57:23,054] WARNING django.server (213) - "GET /static/admin/js/theme.js HTTP/1.1" 404 179
+[2025-11-21 18:57:23,055] WARNING django.server (213) - "GET /static/admin/css/responsive.css HTTP/1.1" 404 179
+[2025-11-21 18:57:23,056] WARNING django.request (253) - Not Found: /static/admin/css/dashboard.css
+[2025-11-21 18:57:23,057] WARNING django.server (213) - "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 404 179
+[2025-11-21 18:57:23,059] WARNING django.request (253) - Not Found: /static/admin/js/nav_sidebar.js
+[2025-11-21 18:57:23,059] WARNING django.server (213) - "GET /static/admin/css/dashboard.css HTTP/1.1" 404 179
+[2025-11-21 18:57:23,059] WARNING django.server (213) - "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 404 179
+[2025-11-21 18:57:23,275] WARNING django.request (253) - Not Found: /admin/logo.png
+[2025-11-21 18:57:23,276] WARNING django.server (213) - "GET /admin/logo.png HTTP/1.1" 404 179

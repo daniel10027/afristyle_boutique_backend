@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { background: #3B82F6; color: white; padding: 20px; text-align: center; }
+        .content { background: #f9f9f9; padding: 20px; }
+        .footer { text-align: center; padding: 20px; font-size: 12px; color: #666; }
+        .button { background: #10B981; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AfriStyle Boutique</h1>
+            <h2>{{ title|default:"Notification" }}</h2>
+        </div>
+
+        <div class="content">
+            {% if user %}
+            <p>Bonjour {{ user.first_name|default:user.username }},</p>
+            {% endif %}
+
+            {% if content %}
+            <p>{{ content|linebreaks }}</p>
+            {% else %}
+            <p>Vous avez reçu une nouvelle notification de AfriStyle Boutique.</p>
+            {% endif %}
+
+            {% if action_url and action_label %}
+            <p style="text-align: center;">
+                <a href="{{ action_url }}" class="button">
+                    {{ action_label }}
+                </a>
+            </p>
+            {% endif %}
+        </div>
+
+        <div class="footer">
+            <p>© 2024 AfriStyle Boutique. Tous droits réservés.</p>
+            <p>Abidjan, Côte d'Ivoire</p>
+            <p>Ceci est un email automatique, merci de ne pas y répondre.</p>
+        </div>
+    </div>
+</body>
+</html>

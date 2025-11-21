@@ -1,0 +1,20 @@
+{% comment %}templates/notifications/base_email.txt{% endcomment %}
+{{ title|default:"Notification AfriStyle Boutique" }}
+
+{% if user %}
+Bonjour {{ user.first_name|default:user.username }},
+{% endif %}
+
+{% if content %}
+{{ content }}
+{% else %}
+Vous avez reçu une nouvelle notification de AfriStyle Boutique.
+{% endif %}
+
+{% if action_url and action_label %}
+Action recommandée : {{ action_label }} -> {{ action_url }}
+{% endif %}
+
+---
+AfriStyle Boutique
+Ceci est un email automatique, merci de ne pas y répondre.
